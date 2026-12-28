@@ -1,5 +1,9 @@
 # Context Budget
 
+> **Moved.** Use `Beeeeen/mcp-wtf/actions/budget@v0.3.0`, from [mcp-wtf](https://github.com/Beeeeen/mcp-wtf). This repository is archived.
+>
+> **Security:** the saved `context-xray-report.json` contains the `env` and `headers` values from your MCP config. If you cached or uploaded one, rotate those credentials.
+
 **Fail the build when your agent's context bill grows past what you budgeted.**
 
 [![CI](https://github.com/Beeeeen/context-budget-action/actions/workflows/ci.yml/badge.svg)](https://github.com/Beeeeen/context-budget-action/actions/workflows/ci.yml)
